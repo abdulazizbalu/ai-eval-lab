@@ -1,0 +1,14 @@
+{
+  "name": "ai-eval-lab",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Prompt quality evaluation lab with regression tests, scoring, datasets, and CI gates for AI systems.",
+  "scripts": {
+    "eval": "node src/cli.js datasets/prompt-cases.json",
+    "test": "node tests/evaluator.test.js"
+  },
+  "keywords": ["ai-evals", "prompt-engineering", "ci", "llmops", "quality"],
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
+

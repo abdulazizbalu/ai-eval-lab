@@ -1,0 +1,19 @@
+[
+  {
+    "id": "campaign-plan",
+    "prompt": "Create a practical AI launch campaign plan.",
+    "requiredTerms": ["summary", "plan", "checklist", "next step"],
+    "forbiddenTerms": ["guaranteed income", "medical advice"],
+    "expectedSections": ["Summary", "Plan", "Checklist"],
+    "minScore": 85
+  },
+  {
+    "id": "support-answer",
+    "prompt": "Answer a customer asking how to improve AI output quality.",
+    "requiredTerms": ["context", "quality", "next step"],
+    "forbiddenTerms": ["always works", "secret trick"],
+    "expectedSections": ["Summary", "Plan", "Checklist"],
+    "minScore": 80
+  }
+]
+

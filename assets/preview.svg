@@ -1,0 +1,14 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="28" fill="#020617"/>
+  <circle cx="190" cy="120" r="240" fill="#22D3EE" fill-opacity="0.18"/>
+  <circle cx="1030" cy="120" r="220" fill="#F59E0B" fill-opacity="0.14"/>
+  <text x="70" y="110" fill="#22D3EE" font-family="Arial" font-size="24" font-weight="700">AI EVAL LAB</text>
+  <text x="70" y="180" fill="#E5F2FF" font-family="Arial" font-size="58" font-weight="800">Test prompts like software.</text>
+  <rect x="70" y="280" width="320" height="150" rx="18" fill="#07111F" stroke="#233348"/>
+  <rect x="440" y="280" width="320" height="150" rx="18" fill="#07111F" stroke="#233348"/>
+  <rect x="810" y="280" width="320" height="150" rx="18" fill="#07111F" stroke="#233348"/>
+  <text x="115" y="365" fill="#F59E0B" font-family="Arial" font-size="48" font-weight="800">92.5</text>
+  <text x="485" y="365" fill="#F59E0B" font-family="Arial" font-size="48" font-weight="800">PASS</text>
+  <text x="855" y="365" fill="#F59E0B" font-family="Arial" font-size="48" font-weight="800">CI</text>
+</svg>
+
